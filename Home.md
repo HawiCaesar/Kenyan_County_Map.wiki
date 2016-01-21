@@ -1,1 +1,2 @@
-This is map of kenya broken down by county
+This is map of Kenya broken down by county using High Charts plugin
+[]([[https://github.com/HawiCaesar/Kenyan_County_Map/map_html.png]])
